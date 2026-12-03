@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Bloqueador de Anuncios del Sakalo",
+  "version": "1.0",
+  "description": "Bloquea dominios de publicidad y rastreadores.",
+  "icons": {
+    "16": "icono.png",
+    "48": "icono.png",
+    "128": "icono.png"
+  },
+  "action": {
+    "default_icon": "icono.png"
+  },
+  "permissions": [
+    "declarativeNetRequest"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "reglas_principales",
+        "enabled": true,
+        "path": "reglas.json"
+      }
+    ]
+  }
+}
